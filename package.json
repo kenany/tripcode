@@ -38,13 +38,13 @@
   },
   "devDependencies": {
     "@kenan/eslint-config": "11.1.18",
-    "@semantic-release/changelog": "7.0.0",
-    "@semantic-release/git": "11.0.1",
+    "@semantic-release/changelog": "8.0.0",
+    "@semantic-release/git": "12.0.0",
     "concat-stream": "2.0.0",
     "conventional-changelog-conventionalcommits": "9.3.1",
     "eslint": "8.57.1",
     "graceful-fs": "4.2.12",
-    "semantic-release": "25.0.9",
+    "semantic-release": "26.0.3",
     "tape": "5.11.0",
     "utf8": "3.0.0"
   }
